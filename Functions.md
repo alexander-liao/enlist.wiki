@@ -131,8 +131,35 @@ Functions operate on data, which can either be an argument or the result of anot
 |`ż`|Zip; Interleave **x** with **y**|
 |`ẓ`|Zip **x** with **y**|
 
-## Two Byte Nilads
+## Assorted Nilads (`Ø`)
 
 |Character|Function|
 |---------|--------|
 |`ØX`|Random float in the range `[0, 1)`|
+
+## Assorted Monads (`Æ`)
+
+|Character|Function|
+|---------|-------|
+|`ÆC`|Count primes up to (including) **z**|
+|`ÆĊ`|Count composites up to (including) **z**|
+|`ÆR`|Inclusive Prime Range|
+|`ÆS`|Sine|
+|`ÆṢ`|Arcsine|
+|`ÆT`|Tangent|
+|`ÆṬ`|Arctangent|
+|`ÆA`|Cosine|
+|`ÆẠ`|Arccosine|
+|`Æs`|Sinh|
+|`Æṣ`|Arcsinh|
+|`Æa`|Cosh|
+|`Æạ`|Arccosh|
+|`Æt`|Tanh|
+|`Æṭ`|Arctanh|
+|`ÆṪ`|Totient|
+|`ÆU`|Remove adjacent equal elements|
+|`Æṁ`|Median|
+|`Æṃ`|Mode|
+|`Æm`|Arithmetic Mean|
+|`Æ∆`|**z**th triangular number|
+|`Æσ`|Standard Deviation|
