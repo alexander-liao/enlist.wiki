@@ -32,7 +32,7 @@ Functions operate on data, which can either be an argument or the result of anot
 |`D`|Convert integer to decimal|
 |`Ḋ`|List Partitions|
 |`E`|**1** if all elements are equal, otherwise **0**|
-|`Ė`|Enumerate; push `[[1, z[1]], [2, z[2]], ...]`|
+|`Ė`|Enumerate; returns `[[1, z[1]], [2, z[2]], ...]`|
 |`F`|Flatten list completely|
 |`G`|Format as a grid|
 |`H`|Convert integer to hexadecimal|
