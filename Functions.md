@@ -130,3 +130,9 @@ Functions operate on data, which can either be an argument or the result of anot
 |`z`|Zip **x** with filler **y**|
 |`ż`|Zip; Interleave **x** with **y**|
 |`ẓ`|Zip **x** with **y**|
+
+## Two Byte Nilads
+
+|Character|Function|
+|---------|--------|
+|`ØX`|Random float in the range `[0, 1)`|
