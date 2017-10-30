@@ -12,3 +12,6 @@ Functions operate on data, which can either be an argument or the result of anot
 |`⁷`|Fifth input (seventh command line argument) or `"\n"`|
 |`⁸`|Sixth input (eighth command line argument) or `[]`|
 |`⁹`|Seventh input (ninth command line argument) or `256`|
+|`⍺`|Left Argument or `0.1`|
+|`⍵`|Right Argument or `1` (TODO)|
+|`π`|Pi|
