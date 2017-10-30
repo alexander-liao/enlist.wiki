@@ -29,14 +29,17 @@ Functions operate on data, which can either be an argument or the result of anot
 |`!`|Factorial(**z**) if **z** is an integer and **z** > 0, -Factorial(abs(**z**)) if **z** is an integer and **z** < 0, Gamma(**z** + 1) otherwise|
 |`A`|Absolute Value|
 |`B`|Convert integer to binary|
+|`Ḅ`|Convert binary to integer|
 |`D`|Convert integer to decimal|
 |`Ḋ`|List Partitions|
+|`Ḍ`|Convert decimal to integer|
 |`E`|**1** if all elements are equal, otherwise **0**|
 |`Ė`|Enumerate; returns `[[1, z[1]], [2, z[2]], ...]`|
 |`F`|Flatten list completely|
 |`G`|Format as a grid|
 |`H`|Convert integer to hexadecimal|
 |`Ḣ`|Pop and return the first value of a list|
+|`Ḥ`|Convert hexadecimal to integer|
 |`İ`|Inverse; 1 / **z** for integers and upside-down (wherever applicable) for characters|
 |`J`|Range of length (`range(len(z))`)|
 |`L`|Length|
