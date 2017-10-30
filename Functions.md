@@ -26,7 +26,7 @@ Functions operate on data, which can either be an argument or the result of anot
 |`’`|Increment|
 |`¹`|Identity|
 |`²`|Square|
-|`!`|Factorial(**z**) if **z** is an integer and **z** > 0, -Factorial(abs(**z**)) if **z** is an integer and **z** < 0, Gamma(**z** + 1) otherwise|
+|`!`|Factorial(**z**) if **z** is a nonnegative integer, -Factorial(abs(**z**)) if **z** is a negative integer, Gamma(**z** + 1) otherwise|
 |`A`|Absolute Value|
 |`B`|Convert integer to binary|
 |`Ḅ`|Convert binary to integer|
