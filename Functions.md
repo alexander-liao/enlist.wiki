@@ -71,3 +71,62 @@ Functions operate on data, which can either be an argument or the result of anot
 |`↻`|Rotate a matrix by 180 degrees|
 |`⁽`|Prefixes|
 |`⁾`|Suffixes|
+
+## Single Byte Dyads
+
+|Character|Function|
+|---------|--------|
+|`_`|Subtraction|
+|`+`|Addition|
+|`±`|`[x + y, x - y]`|
+|`*`|Exponentiation|
+|`×`|Multiplication|
+|`÷`|Floating-Point Division|
+|`:`|Integer Division|
+|`%`|Modulus|
+|`&`|Bitwise AND|
+|`|`|Bitwise OR|
+|`^`|Bitwise XOR|
+|`<`|Less-than|
+|`≤`|Less-than or equal|
+|`=`|Equals; does not vectorize|
+|`e`|Equals; vectorizes|
+|`≈`|Similar; same length if lists, within **1** of each other if numbers|
+|`n`|Not Equals; vectorizes|
+|`≠`|Not Equals; does not vectorize|
+|`≥`|Greater-than or equal|
+|`>`|Greater-than|
+|`»`|Maximum|
+|`«`|Minimum|
+|`,`|Pair; return `[x, y]`|
+|`;`|Concatenate/Append|
+|`·`|Dot Product|
+|`←`|Rotate rows left|
+|`→`|Rotate rows right|
+|`↑`|Rotate left; does not vectorize|
+|`↓`|Rotate right; does not vectorize|
+|`b`|Convert **x** to base **y**|
+|`ḃ`|Convert **x** to bijective base **y**|
+|`ċ`|Combinations of **x** with **y** elements|
+|`ė`|**1** if **x** is an element of **y**, otherwise **0**|
+|`ẹ`|**0** if **x** is an element of **y**, otherwise **1**|
+|`g`|GCD|
+|`ḣ`|Head; get first **y** elements of **x**|
+|`ḥ`|Head; get all but last **y** elements of **x**|
+|`j`|Join **x** with separator **y**|
+|`l`|LCM|
+|`m`|Modular; get every **y**th element of **x**. Append to its reverse if **y** is **0**|
+|`ṁ`|Mold; shape the contents of **x** like **y**. Repeats elements of **x** if necessary|
+|`r`|Range `[x, y]`|
+|`ṙ`|Range `(x, y)`|
+|`ṛ`|Range `[x, y)`|
+|`s`|Slice **x** into lists of length **y**|
+|`ṡ`|Return overlapping slices of length **y** of **x**|
+|`ŝ`|Slice **x** into **y** lists of similar length|
+|`ṣ`|Split **x** at occurrences of **y**|
+|`ṫ`|Tail; get all but first **y** elements of **x**|
+|`ṭ`|Tail; get last **y** elements of **x**|
+|`ẏ`|Flatten **x** by **y** layers|
+|`z`|Zip **x** with filler **y**|
+|`ż`|Zip; Interleave **x** with **y**|
+|`ẓ`|Zip **x** with **y**|
