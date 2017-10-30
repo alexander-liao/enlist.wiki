@@ -41,6 +41,7 @@ Functions operate on data, which can either be an argument or the result of anot
 |`J`|Range of length (`range(len(z))`)|
 |`L`|Length|
 |`Ḷ`|Lowered Range; `0 .. z - 1`|
+|`Ṇ`|Logical NOT; does not vectorize|
 |`P`|Product|
 |`Ṗ`|Permutations|
 |`R`|Range; `1 .. z`|
