@@ -191,8 +191,8 @@ Functions operate on data, which can either be an argument or the result of anot
 |---------|--------|
 |`æ←`|Cyclic Predecessor of element **x** in **y**|
 |`æ→`|Cyclic Successor of element **x** in **y**|
-|`æ«`|Bit-Shift; **x * 2 ^ y**|
-|`æ»`|Bit-Shift; **x * 2 ^ -y**; returns an integer|
+|`æ«`|Left Bit-Shift; **x * 2 ^ y**|
+|`æ»`|Right Bit-Shift; **x * 2 ^ -y**; returns an integer|
 |`æ√`|General Root; **x ^ (1 / y)**|
 |`æx`|Random integer in the range `[x, y]`|
 
