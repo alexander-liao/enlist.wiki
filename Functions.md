@@ -158,8 +158,10 @@ Functions operate on data, which can either be an argument or the result of anot
 |`Æṭ`|Arctanh|
 |`ÆṪ`|Totient|
 |`ÆU`|Remove adjacent equal elements|
+|`ÆI`|**1** if **z** is an integer else **0**|
 |`Æṁ`|Median|
 |`Æṃ`|Mode|
 |`Æm`|Arithmetic Mean|
 |`Æ∆`|**z**th triangular number|
 |`Æσ`|Standard Deviation|
+|`Æ√`|Integer Square Root|
