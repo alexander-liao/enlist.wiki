@@ -165,3 +165,22 @@ Functions operate on data, which can either be an argument or the result of anot
 |`Æ∆`|**z**th triangular number|
 |`Æσ`|Standard Deviation|
 |`Æ√`|Integer Square Root|
+
+## Assorted Monads (`Œ`)
+
+|Character|Function|
+|---------|--------|
+|`ŒB`|Bounce; yield `z[:-1] + z[::-1]`. Vectorizes to layer 1|
+|`ŒḄ`|Bounce; yield `z[:-1] + z[::-1]`. Does not vectorize|
+|`ŒD`|Matrix Diagonals. Starts from the small diagonal in the bottom left corner|
+|`ŒḊ`|Matrix Antidiagonals. Starts from the small diagonal in the bottom right corner|
+|`ŒḌ`|Reconstruct a matrix from its diagonals; diagonals can be in any rotation but must be in the right order|
+|`ŒM`|Matrix Diagonals. Starts with the main diagonal|
+|`ŒṀ`|Matrix Antidiagonals. Starts with the main antidiagonal|
+|`Œ_`|Yield `[]` given an argument. Suppresses output|
+|`ŒT`|Count the number of truthy elements|
+|`ŒṖ`|Powerset|
+|`Œg`|Group equal elements|
+|`Œr`|Run-Length Encode|
+|`Œṙ`|Run-Length Decode|
+|`Œ√`|**1** if **z** is a perfect square else **0**|
