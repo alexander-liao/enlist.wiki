@@ -184,3 +184,26 @@ Functions operate on data, which can either be an argument or the result of anot
 |`Œr`|Run-Length Encode|
 |`Œṙ`|Run-Length Decode|
 |`Œ√`|**1** if **z** is a perfect square else **0**|
+
+## Assorted Dyads (`æ`)
+
+|Character|Function|
+|---------|--------|
+|`æ←`|Cyclic Predecessor of element **x** in **y**|
+|`æ→`|Cyclic Successor of element **x** in **y**|
+|`æ«`|Bit-Shift; **x * 2 ^ y**|
+|`æ»`|Bit-Shift; **x * 2 ^ -y**; returns an integer|
+|`æ√`|General Root; **x ^ (1 / y)**|
+|`æx`|Random integer in the range `[x, y]`|
+
+## Assorted Dyads (`œ`)
+
+|Character|Function|
+|---------|--------|
+|`œc`|Choose; `nCr`|
+|`œp`|Pick; `nPr`|
+|`œ←`|Cyclic Predecessor of sublist **x** in **y**|
+|`œ→`|Cyclic Successor of sublist **x** in **y**|
+|`œx`|Random float in the range `[x, y)`|
+|`œḷ`|Left Argument; `x`|
+|`œṛ`|Right Argument; `y`|
