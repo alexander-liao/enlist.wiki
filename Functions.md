@@ -85,7 +85,7 @@ Functions operate on data, which can either be an argument or the result of anot
 |`:`|Integer Division|
 |`%`|Modulus|
 |`&`|Bitwise AND|
-|`|`|Bitwise OR|
+|`\|`|Bitwise OR|
 |`^`|Bitwise XOR|
 |`<`|Less-than|
 |`≤`|Less-than or equal|
